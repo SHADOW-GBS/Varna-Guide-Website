@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Varna City Guide</title>
+  <meta name="description" content="Plan a first visit to Varna on the Black Sea with six local stops.">
+  <meta property="og:title" content="Home | Varna City Guide">
+  <meta property="og:description" content="Plan a first visit to Varna on the Black Sea with six local stops.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body id="index">
+  <header>
+    <a class="logo" href="index.html"><span aria-hidden="true">≋</span> Bulgaria </a>
+    <a class="logo" href="index.html">
+  <img src="https://flagcdn.com/w80/bg.png"
+       alt="Bulgarian flag"
+       style="width: 50px; height: auto; border-radius: 0;">
+
+</a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="favourites.html">Favourites (<span id="count">0</span>)</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <strong>BLACK SEA COAST &nbsp; / &nbsp; BULGARIA</strong>
+      <h1>Varna City</h1>
+      <p>Explore the history, culture and beautiful beaches of Varna</p>
+      <a class="button" href="attractions.html">Explore all six places →</a>
+      <a href="#map">View map ↓</a>
+    </section>
+    <p class="featured">Three stops to start with</p>
+    <div id="cards"></div>
+    <p id="notice" role="status"></p>
+    <h2 id="map">Find your way around</h2>
+    <p>Choose a number on the sketch map. Google map  shows the exact location.</p>
+    <section class="guide">
+      <div id="pins"></div>
+      <div>
+        <label for="choice">Choose a place</label>
+        <select id="choice"></select>
+        <p id="tip" role="status"></p>
+        <a id="street">Open street map</a>
+      </div>
+    </section>
+  </main>
+  <footer>Varna Guide &nbsp; / &nbsp; Bulgaria · Black Sea coast</footer>
+</body>
+</html>

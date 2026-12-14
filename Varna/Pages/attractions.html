@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attractions | Varna City Guide</title>
+  <meta name="description" content="Search six places in Varna by name, area or category.">
+  <meta property="og:title" content="Attractions | Varna City Guide">
+  <meta property="og:description" content="Search six places in Varna by name, area or category.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body id="attractions">
+  <header>
+    <a class="logo" href="index.html"><span aria-hidden="true">≋</span> Varna Guide</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attractions.html" aria-current="page">Attractions</a>
+      <a href="favourites.html">Favourites (<span id="count">0</span>)</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Explore Varna</h1>
+    <div class="filters">
+      <div>
+        <label for="search">Search places</label>
+        <input id="search" type="search" placeholder="Try beach or gold">
+      </div>
+      <div>
+        <label for="category">Category</label>
+        <select id="category">
+          <option>All</option>
+          <option>Outdoors</option>
+          <option>History</option>
+          <option>Landmark</option>
+        </select>
+      </div>
+    </div>
+    <div id="cards"></div>
+    <p id="notice" role="status"></p>
+  </main>
+  <footer>Varna Guide &nbsp; / &nbsp; Bulgaria · Black Sea coast</footer>
+</body>
+</html>

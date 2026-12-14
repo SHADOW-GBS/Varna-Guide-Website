@@ -1,0 +1,91 @@
+/* Shared colours, text and navigation */
+* { box-sizing: border-box; }
+body {
+  width: 92%;
+  max-width: 1150px;
+  margin: auto;
+  background: #f2f8f7;
+  color: #093747;
+  font: 17px/1.5 Arial, sans-serif;
+}
+header, nav, article div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+header { justify-content: space-between; padding: 18px 0; }
+a { color: #006566; overflow-wrap: anywhere; }
+nav a, .logo { font-weight: bold; text-decoration: none; }
+.logo { font: bold 28px Georgia, serif; }
+a:hover, [aria-current] { text-decoration: underline; text-underline-offset: 6px; }
+:focus-visible { outline: 3px solid #b33a11; outline-offset: 3px; }
+h1, h2, .featured { font: bold 32px Georgia, serif; }
+article h2 { font-size: 25px; margin: 8px 0 0; }
+.hero {
+  background: linear-gradient(90deg, #032938ed, #03293855), url("../media/images/varna-beach-hero.png") center/cover;
+  color: white;
+  padding: 7% 5%;
+  border-radius: 20px;
+}
+.hero a { color: white; display: inline-block; margin: 8px 12px 0 0; }
+button, .button {
+  background: #006365;
+  color: white;
+  font: bold 15px Arial, sans-serif;
+  padding: 13px 10px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.hero .button, .active { background: #ffda78; color: #093747; text-decoration: none; }
+.details { background: #def1ef; color: #06494c; }
+button:hover, .hero .button:hover { background: #093747; color: white; }
+
+/* Cards, map and forms */
+article, .guide, form { padding: 16px; border-radius: 16px; background: white; }
+article { display: flex; flex-direction: column; }
+article div { margin-top: auto; }
+img { width: 100%; height: 220px; object-fit: cover; border-radius: 10px; }
+small { color: #286560; font-weight: bold; margin-top: 15px; }
+#pins { position: relative; background: url("../media/map.svg") center/100% 100%; }
+#pins button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+#contact main, #about main { max-width: 720px; margin: auto; }
+input, select, textarea {
+  width: 100%;
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #507675;
+  border-radius: 8px;
+  margin: 6px 0 18px;
+}
+footer { border-top: 1px solid #abc8c7; margin: 42px 0; padding-top: 18px; }
+/* Start with one column on small screens. */
+#cards, .guide, .filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+nav { font-size: 16px; }
+h1 { font-size: 40px; margin: 16px 0; }
+.hero strong { font-size: 13px; letter-spacing: 2px; }
+#pins { min-height: 235px; }
+/* Tablet, then desktop */
+@media (min-width: 720px) {
+  #cards, .filters, .guide { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 66px; }
+  nav { gap: 22px; }
+}
+@media (min-width: 1080px) {
+  #cards { grid-template-columns: 1fr 1fr 1fr; }
+  .guide { grid-template-columns: 2fr 1fr; }
+  #pins { min-height: 360px; }
+}

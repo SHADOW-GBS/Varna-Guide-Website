@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Varna City Guide</title>
+  <meta name="description" content="Contact Varna Guide by email with questions about the city or its attractions.">
+  <meta property="og:title" content="Contact | Varna City Guide">
+  <meta property="og:description" content="Contact Varna Guide by email with questions about the city or its attractions.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body id="contact">
+  <header>
+    <a class="logo" href="index.html"><span aria-hidden="true">≋</span> Varna Guide</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="favourites.html">Favourites (<span id="count">0</span>)</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact us</h1>
+    <p>Write your question here, then press Send in your email app.</p>
+    <p>If the app does not open, email <a id="address" href="mailto:G1422@globalbanking.ac.uk">G14222@globalbanking.ac.uk</a>.</p>
+    <form novalidate>
+      <label for="name">Name</label>
+      <input id="name" required>
+      <label for="email">Email address</label>
+      <input type="email" id="email" required>
+      <label for="message">Question about Varna (up to 500 characters)</label>
+      <textarea id="message" maxlength="500" rows="5" required></textarea>
+      <button>Open email app</button>
+      <p id="feedback" role="status"></p>
+    </form>
+  </main>
+  <footer>Varna Guide &nbsp; / &nbsp; Bulgaria · Black Sea coast</footer>
+</body>
+</html>
